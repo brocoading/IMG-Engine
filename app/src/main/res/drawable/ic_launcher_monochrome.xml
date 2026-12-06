@@ -4,10 +4,30 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Outer subtle orbital ring -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,28 A26,26 0 1,0 54,80 A26,26 0 1,0 54,28 Z M54,36 A18,18 0 1,1 54,72 A18,18 0 1,1 54,36 Z" />
+        android:fillColor="#00000000"
+        android:pathData="M54,22.5 A31.5,31.5 0 1,1 53.99,22.5 Z"
+        android:strokeAlpha="0.65"
+        android:strokeWidth="0.95"
+        android:strokeColor="#FFFFFFFF" />
+    <!-- Inner orbital ring -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M54,40 L66,62 L42,62 Z" />
+        android:fillColor="#00000000"
+        android:pathData="M54,26.8 A27.2,27.2 0 1,1 53.99,26.8 Z"
+        android:strokeWidth="1.35"
+        android:strokeColor="#FFFFFFFF" />
+    <!-- Bottom-left orbital dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36.8,70.25 A1.35,1.35 0 1,1 36.79,70.25 Z" />
+    <!-- Top-right subtle 4-point sparkle -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70.5,34.4 C70.5,36.06 71.44,37.0 73.1,37.0 C71.44,37.0 70.5,37.94 70.5,39.6 C70.5,37.94 69.56,37.0 67.9,37.0 C69.56,37.0 70.5,36.06 70.5,34.4 Z" />
+    <!-- Central orb with 4-point core sparkle cutout -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,32.7 A21.3,21.3 0 1,1 53.99,32.7 Z M54,42.1 C54,49.72 58.28,54 65.9,54 C58.28,54 54,58.28 54,65.9 C54,58.28 49.72,54 42.1,54 C49.72,54 54,49.72 54,42.1 Z" />
 </vector>

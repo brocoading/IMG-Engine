@@ -3,8 +3,8 @@
     <style name="Theme.ImgEngine" parent="Theme.AppCompat.DayNight.NoActionBar" />
 
     <style name="Theme.ImgEngine.Starting" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">#0E1016</item>
-        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_round</item>
+        <item name="windowSplashScreenBackground">#4D43FE</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
         <item name="postSplashScreenTheme">@style/Theme.ImgEngine</item>
     </style>
 </resources>
