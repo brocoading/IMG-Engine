@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IMG Engine</string>
+    <string name="app_tagline">Every image tool you need, in one engine.</string>
+    <string name="offline_badge">100% On-Device • Private</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Studio</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_batch">Batch</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_start">Launch Studio</string>
+    <string name="onboard_1_title">Privacy-First by Design</string>
+    <string name="onboard_1_desc">Every edit, AI cutout, OCR scan, and conversion runs strictly on your device. Nothing ever leaves your phone.</string>
+    <string name="onboard_2_title">Non-Destructive Layer Engine</string>
+    <string name="onboard_2_desc">Tune tone curves, HSL channels, 42 color LUTs, blurs, vector ink, and curved text with unlimited undo and auto-save.</string>
+    <string name="onboard_3_title">Every Image Tool in One Place</string>
+    <string name="onboard_3_desc">Convert 10 formats, hit exact KB targets, build PDFs, stitch screenshots, generate QR codes, and process batches seamlessly.</string>
+
+    <!-- Home & Import -->
+    <string name="home_search_hint">Search 40+ tools or projects…</string>
+    <string name="import_gallery">Gallery</string>
+    <string name="import_camera">Camera</string>
+    <string name="import_clipboard">Clipboard</string>
+    <string name="import_multi">Multi-Pick</string>
+    <string name="import_drop_hint">Drop an image here or pick from your device</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="see_all">See all</string>
+    <string name="no_recent_projects">No saved projects yet. Import a photo to start editing.</string>
+
+    <!-- Editor -->
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_peek">Hold to compare</string>
+    <string name="editor_export">Export</string>
+
+    <!-- Export & Compare -->
+    <string name="export_title">Export Studio</string>
+    <string name="export_format">Format</string>
+    <string name="export_quality">Quality</string>
+    <string name="export_strip_exif">Strip EXIF metadata</string>
+    <string name="export_save_gallery">Save to Device</string>
+    <string name="export_share">Share</string>
+
+    <!-- Projects -->
+    <string name="projects_title">Projects Library</string>
+    <string name="projects_favorites">Favorites</string>
+    <string name="projects_all">All</string>
+    <string name="projects_empty">Your studio library is empty</string>
+    <string name="projects_empty_desc">Open any image in the Editor and your non-destructive layer stack saves automatically.</string>
+
+    <!-- Batch -->
+    <string name="batch_title">Batch Queue</string>
+    <string name="batch_empty">No batch jobs queued</string>
+    <string name="batch_empty_desc">Run multi-image conversions, compression, watermarks, or PDF exports in the background.</string>
+
+    <!-- Settings & About -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme Mode</string>
+    <string name="settings_dynamic_color">Material You Dynamic Color</string>
+    <string name="settings_language">App Language</string>
+    <string name="settings_defaults">Export Defaults</string>
+    <string name="settings_haptics">Tactile Haptics</string>
+    <string name="settings_cleanup">Clear Working Cache</string>
+    <string name="settings_about">About &amp; Offline Privacy</string>
+    <string name="privacy_manifesto" formatted="false">IMG Engine processes 100% of images, AI segmentation, OCR, barcode scans, and PDF documents locally on your device CPU/GPU. Zero telemetry, zero analytics, and zero cloud uploads.</string>
+
+    <!-- Common -->
+    <string name="processing">Processing…</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="camera_permission_needed">Camera permission is needed to capture photos or scan codes live.</string>
+    <string name="grant_permission">Grant Permission</string>
+</resources>

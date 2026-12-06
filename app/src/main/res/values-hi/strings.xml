@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IMG Engine</string>
+    <string name="app_tagline">हर इमेज टूल जिसकी आपको ज़रूरत है, एक ही इंजन में।</string>
+    <string name="offline_badge">100% ऑन-डिवाइस • प्राइवेट</string>
+
+    <string name="nav_home">स्टूडियो</string>
+    <string name="nav_projects">प्रोजेक्ट्स</string>
+    <string name="nav_batch">बैच</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="onboard_skip">छोड़ें</string>
+    <string name="onboard_next">आगे</string>
+    <string name="onboard_start">स्टूडियो शुरू करें</string>
+    <string name="onboard_1_title">प्राइवेसी-फर्स्ट डिज़ाइन</string>
+    <string name="onboard_1_desc">हर एडिट, AI कटआउट, OCR स्कैन और कन्वर्ज़न पूरी तरह आपके डिवाइस पर होता है। कुछ भी अपलोड नहीं होता।</string>
+    <string name="onboard_2_title">नॉन-डिस्ट्रक्टिव लेयर इंजन</string>
+    <string name="onboard_2_desc">कर्व्स, HSL, 42 कलर LUTs, ब्लर, ड्रॉइंग और टेक्स्ट को अनलिमिटेड अनडू और ऑटो-सेव के साथ एडिट करें।</string>
+    <string name="onboard_3_title">सारे इमेज टूल एक जगह</string>
+    <string name="onboard_3_desc">10 फ़ॉर्मैट कन्वर्ट करें, सटीक KB साइज कंप्रेस करें, PDF बनाएं, स्क्रीनशॉट जोड़ें, QR कोड और बैच प्रोसेसिंग करें।</string>
+
+    <string name="home_search_hint">40+ टूल्स या प्रोजेक्ट्स खोजें…</string>
+    <string name="import_gallery">गैलरी</string>
+    <string name="import_camera">कैमरा</string>
+    <string name="import_clipboard">क्लिपबोर्ड</string>
+    <string name="import_multi">मल्टी-पिक</string>
+    <string name="import_drop_hint">यहाँ इमेज ड्रॉप करें या डिवाइस से चुनें</string>
+    <string name="recent_projects">हाल के प्रोजेक्ट्स</string>
+    <string name="see_all">सभी देखें</string>
+    <string name="no_recent_projects">अभी कोई प्रोजेक्ट सेव नहीं है। एडिटिंग शुरू करने के लिए फ़ोटो चुनें।</string>
+
+    <string name="editor_undo">अनडू</string>
+    <string name="editor_redo">रीडू</string>
+    <string name="editor_peek">तुलना के लिए दबाए रखें</string>
+    <string name="editor_export">एक्सपोर्ट</string>
+
+    <string name="export_title">एक्सपोर्ट स्टूडियो</string>
+    <string name="export_format">फ़ॉर्मैट</string>
+    <string name="export_quality">क्वालिटी</string>
+    <string name="export_strip_exif">EXIF मेटाडेटा हटाएँ</string>
+    <string name="export_save_gallery">डिवाइस में सेव करें</string>
+    <string name="export_share">शेयर करें</string>
+
+    <string name="projects_title">प्रोजेक्ट लाइब्रेरी</string>
+    <string name="projects_favorites">पसंदीदा</string>
+    <string name="projects_all">सभी</string>
+    <string name="projects_empty">आपकी स्टूडियो लाइब्रेरी खाली है</string>
+    <string name="projects_empty_desc">एडिटर में कोई भी फ़ोटो खोलें, आपकी लेयर हिस्ट्री अपने आप सेव हो जाएगी।</string>
+
+    <string name="batch_title">बैच क्यू</string>
+    <string name="batch_empty">कोई बैच जॉब कतार में नहीं है</string>
+    <string name="batch_empty_desc">बैकग्राउंड में मल्टी-इमेज कन्वर्ज़न, कंप्रेशन, वॉटरमार्क या PDF एक्सपोर्ट चलाएँ।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_appearance">दिखावट</string>
+    <string name="settings_theme">थीम मोड</string>
+    <string name="settings_dynamic_color">डायनामिक कलर</string>
+    <string name="settings_language">ऐप की भाषा</string>
+    <string name="settings_defaults">एक्सपोर्ट डिफ़ॉल्ट</string>
+    <string name="settings_haptics">हैप्टिक फीडबैक</string>
+    <string name="settings_cleanup">कैश साफ़ करें</string>
+    <string name="settings_about">परिचय व ऑफलाइन प्राइवेसी</string>
+    <string name="privacy_manifesto" formatted="false">IMG Engine 100% इमेज, AI सेगमेंटेशन, OCR, बारकोड स्कैन और PDF आपके डिवाइस पर ही प्रोसेस करता है। कोई क्लाउड अपलोड या ट्रैकिंग नहीं।</string>
+
+    <string name="processing">प्रोसेस हो रहा है…</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="delete">हटाएँ</string>
+    <string name="camera_permission_needed">लाइव फ़ोटो या कोड स्कैन करने के लिए कैमरा अनुमति आवश्यक है।</string>
+    <string name="grant_permission">अनुमति दें</string>
+</resources>

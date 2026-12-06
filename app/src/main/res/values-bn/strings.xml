@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IMG Engine</string>
+    <string name="app_tagline">আপনার প্রয়োজনীয় প্রতিটি ইমেজ টুল, এক ইঞ্জিনে।</string>
+    <string name="offline_badge">১০০% অন-ডিভাইস • প্রাইভেট</string>
+
+    <string name="nav_home">স্টুডিও</string>
+    <string name="nav_projects">প্রজেক্ট</string>
+    <string name="nav_batch">ব্যাচ</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <string name="onboard_skip">এড়িয়ে যান</string>
+    <string name="onboard_next">পরবর্তী</string>
+    <string name="onboard_start">স্টুডিও শুরু করুন</string>
+    <string name="onboard_1_title">প্রাইভেসি-ফার্স্ট ডিজাইন</string>
+    <string name="onboard_1_desc">প্রতিটি এডিট, এআই কাটআউট, ওসিআর স্ক্যান এবং কনভার্সন আপনার ডিভাইসেই সম্পন্ন হয়। কিছুই বাইরে পাঠানো হয় না।</string>
+    <string name="onboard_2_title">নন-ডেস্ট্রাক্টিভ লেয়ার ইঞ্জিন</string>
+    <string name="onboard_2_desc">কার্ভস, এইচএসএল, ৪২টি কালার এলইউটি, ব্লার, ড্রয়িং এবং টেক্সট এডিট করুন আনলিমিটেড আনডু ও অটো-সেভ সহ।</string>
+    <string name="onboard_3_title">সব ইমেজ টুল এক জায়গায়</string>
+    <string name="onboard_3_desc">১০টি ফরম্যাটে কনভার্ট, নির্দিষ্ট কেবি সাইজ কম্প্রেশন, পিডিএফ, কোলাজ, কিউআর কোড এবং ব্যাচ প্রসেসিং।</string>
+
+    <string name="home_search_hint">৪০+ টুল বা প্রজেক্ট খুঁজুন…</string>
+    <string name="import_gallery">গ্যালারি</string>
+    <string name="import_camera">ক্যামেরা</string>
+    <string name="import_clipboard">ক্লিপবোর্ড</string>
+    <string name="import_multi">মাল্টি-পিক</string>
+    <string name="import_drop_hint">এখানে ছবি ড্রপ করুন অথবা ডিভাইস থেকে বাছাই করুন</string>
+    <string name="recent_projects">সাম্প্রতিক প্রজেক্ট</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="no_recent_projects">এখনও কোনো প্রজেক্ট সেভ করা হয়নি। এডিটিং শুরু করতে একটি ছবি ইমপোর্ট করুন।</string>
+
+    <string name="editor_undo">আনডু</string>
+    <string name="editor_redo">রিডু</string>
+    <string name="editor_peek">তুলনা করতে ধরে রাখুন</string>
+    <string name="editor_export">এক্সপোর্ট</string>
+
+    <string name="export_title">এক্সপোর্ট স্টুডিও</string>
+    <string name="export_format">ফরম্যাট</string>
+    <string name="export_quality">কোয়ালিটি</string>
+    <string name="export_strip_exif">EXIF মেটাডাটা মুছুন</string>
+    <string name="export_save_gallery">ডিভাইসে সেভ করুন</string>
+    <string name="export_share">শেয়ার করুন</string>
+
+    <string name="projects_title">প্রজেক্ট লাইব্রেরি</string>
+    <string name="projects_favorites">পছন্দের</string>
+    <string name="projects_all">সব</string>
+    <string name="projects_empty">আপনার স্টুডিও লাইব্রেরি খালি</string>
+    <string name="projects_empty_desc">এডিটরে যেকোনো ছবি খুলুন, আপনার লেয়ার স্ট্যাক স্বয়ংক্রিয়ভাবে সেভ হবে।</string>
+
+    <string name="batch_title">ব্যাচ কিউ</string>
+    <string name="batch_empty">কোনো ব্যাচ জব নেই</string>
+    <string name="batch_empty_desc">ব্যাকগ্রাউন্ডে মাল্টি-ইমেজ কনভার্সন, কম্প্রেশন, ওয়াটারমার্ক বা পিডিএফ এক্সপোর্ট চালান।</string>
+
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_appearance">অ্যাপিয়ারেন্স</string>
+    <string name="settings_theme">থিম মোড</string>
+    <string name="settings_dynamic_color">ডায়নামিক কালার</string>
+    <string name="settings_language">অ্যাপের ভাষা</string>
+    <string name="settings_defaults">এক্সপোর্ট ডিফল্ট</string>
+    <string name="settings_haptics">হ্যাপটিক ফিডব্যাক</string>
+    <string name="settings_cleanup">ক্যাশ পরিষ্কার করুন</string>
+    <string name="settings_about">সম্পর্কে ও অফলাইন প্রাইভেসি</string>
+    <string name="privacy_manifesto" formatted="false">IMG Engine ১০০% ছবি, এআই সেগমেন্টেশন, ওসিআর, বারকোড স্ক্যান এবং পিডিএফ আপনার ডিভাইসেই প্রসেস করে। কোনো ক্লাউড আপলোড বা ট্র্যাকিং নেই।</string>
+
+    <string name="processing">প্রসেস হচ্ছে…</string>
+    <string name="cancel">বাতিল</string>
+    <string name="delete">মুছুন</string>
+    <string name="camera_permission_needed">লাইভ ছবি তোলা বা কোড স্ক্যানের জন্য ক্যামেরা পারমিশন প্রয়োজন।</string>
+    <string name="grant_permission">অনুমতি দিন</string>
+</resources>

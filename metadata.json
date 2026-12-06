@@ -1,0 +1,6 @@
+{
+  "name": "IMG Engine",
+  "description": "Every image tool you need, in one offline privacy-first engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
